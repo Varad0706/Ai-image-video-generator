@@ -1,0 +1,29 @@
+# Core Dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers>=0.21.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# Image Processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Web Interface
+gradio>=4.0.0
+
+# API & Networking
+requests>=2.31.0
+replicate>=0.15.0
+
+# Utilities
+numpy>=1.24.0
+scipy>=1.11.0
+tqdm>=4.65.0
+
+# Optional but Recommended
+xformers>=0.0.20  # For faster generation (optional, may need manual install)
+
+# For video processing (if needed locally)
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.8

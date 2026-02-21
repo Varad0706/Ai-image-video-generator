@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Generator - Quick Start</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin: 0.5rem;
+        }
+        
+        .step {
+            background: #f8f9fa;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+        }
+        
+        .step h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .step code {
+            background: #2d3748;
+            color: #68d391;
+            padding: 1rem;
+            display: block;
+            border-radius: 10px;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .feature {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .feature h3 {
+            color: #667eea;
+            margin: 1rem 0;
+            font-size: 1.3rem;
+        }
+        
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 10px;
+        }
+        
+        .success {
+            background: #d4edda;
+            border-left: 5px solid #28a745;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 10px;
+        }
+        
+        .specs {
+            background: #e9ecef;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+        }
+        
+        .specs table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .specs td {
+            padding: 1rem;
+            border-bottom: 1px solid #dee2e6;
+        }
+        
+        .specs td:first-child {
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 1rem 0.5rem 1rem 0;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+        
+        .button:hover {
+            transform: translateY(-2px);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 2px solid #e9ecef;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 AI Image & Video Generator</h1>
+        <p class="subtitle">Complete Setup for Your RTX 3050 + 16GB RAM</p>
+        
+        <div style="text-align: center;">
+            <span class="badge">✨ Text-to-Image</span>
+            <span class="badge">🎬 Text-to-Video</span>
+            <span class="badge">🖼️ Image-to-Video</span>
+            <span class="badge">⚡ Free & Unlimited</span>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="icon">🚀</div>
+                <h3>Local Generation</h3>
+                <p>Generate unlimited images on your RTX 3050. No subscriptions, no limits!</p>
+            </div>
+            <div class="feature">
+                <div class="icon">⚡</div>
+                <h3>Optimized</h3>
+                <p>Specially tuned for 4-8GB VRAM. Fast and memory-efficient!</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🎬</div>
+                <h3>Video Creation</h3>
+                <p>Create videos with free cloud APIs. Animate your images!</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🎨</div>
+                <h3>Easy to Use</h3>
+                <p>Beautiful web interface. No coding required!</p>
+            </div>
+        </div>
+
+        <div class="specs">
+            <h2 style="color: #667eea; margin-bottom: 1rem;">📋 Your System</h2>
+            <table>
+                <tr>
+                    <td>GPU</td>
+                    <td>NVIDIA RTX 3050 (4-8GB VRAM) ✅</td>
+                </tr>
+                <tr>
+                    <td>RAM</td>
+                    <td>16GB ✅</td>
+                </tr>
+                <tr>
+                    <td>Supported</td>
+                    <td>Image Generation (512-768px), Video via Cloud APIs</td>
+                </tr>
+                <tr>
+                    <td>Speed</td>
+                    <td>15-30 seconds per image at 512x512</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="step">
+            <h2>Step 1: Install Python 3.10</h2>
+            <p>Download from: <a href="https://www.python.org/downloads/release/python-31011/">python.org</a></p>
+            <p><strong>Important:</strong> Check "Add Python to PATH" during installation!</p>
+            <code>python --version<br># Should show: Python 3.10.11</code>
+        </div>
+
+        <div class="step">
+            <h2>Step 2: Install CUDA 11.8</h2>
+            <p>Download from: <a href="https://developer.nvidia.com/cuda-11-8-0-download-archive">NVIDIA CUDA 11.8</a></p>
+            <p>Select: Windows → x86_64 → 11 → exe (local)</p>
+            <p><strong>After installation:</strong> Restart your computer</p>
+        </div>
+
+        <div class="step">
+            <h2>Step 3: Update GPU Drivers</h2>
+            <p>Download from: <a href="https://www.nvidia.com/download/index.aspx">NVIDIA Drivers</a></p>
+            <p>Select RTX 3050 → Windows → Download latest driver</p>
+        </div>
+
+        <div class="step">
+            <h2>Step 4: Install PyTorch with CUDA</h2>
+            <p>Open Command Prompt as Administrator and run:</p>
+            <code>pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118</code>
+            <p><em>This downloads about 2-3GB, may take 5-10 minutes</em></p>
+        </div>
+
+        <div class="step">
+            <h2>Step 5: Install Application</h2>
+            <p>Navigate to the ai_generator folder:</p>
+            <code>cd path\to\ai_generator<br>pip install -r requirements.txt</code>
+            <p><em>This downloads about 5-8GB, may take 10-15 minutes</em></p>
+        </div>
+
+        <div class="step">
+            <h2>Step 6: Run the Application</h2>
+            <p><strong>Windows:</strong> Double-click <code>start.bat</code></p>
+            <p><strong>Or manually:</strong></p>
+            <code>python app.py</code>
+            <p><strong>First run only:</strong> Downloads Stable Diffusion model (4GB, 10-20 minutes)</p>
+        </div>
+
+        <div class="success">
+            <h2 style="color: #28a745;">✅ Ready to Generate!</h2>
+            <p>Open your browser to: <strong>http://localhost:7860</strong></p>
+            <p>Start creating amazing AI art! 🎉</p>
+        </div>
+
+        <div class="warning">
+            <h2 style="color: #856404;">💡 Quick Tips</h2>
+            <ul style="margin-left: 2rem; margin-top: 1rem;">
+                <li>Start with 512x512 resolution for fastest results</li>
+                <li>Use 25 steps for good quality/speed balance</li>
+                <li>Add negative prompts for better quality</li>
+                <li>First generation is slow (model loading), then fast!</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin: 3rem 0;">
+            <h2 style="color: #667eea; margin-bottom: 1rem;">📚 Documentation</h2>
+            <a href="README.md" class="button">📖 Full Documentation</a>
+            <a href="SETUP_GUIDE.md" class="button">🔧 Detailed Setup</a>
+            <a href="PROMPT_GUIDE.md" class="button">🎨 Prompt Examples</a>
+            <a href="TROUBLESHOOTING.md" class="button">🔧 Troubleshooting</a>
+        </div>
+
+        <div class="step">
+            <h2>🎯 Example: Generate Your First Image</h2>
+            <p><strong>Prompt:</strong></p>
+            <code>a beautiful mountain landscape at sunset, golden hour lighting, highly detailed, 8k quality, professional photography</code>
+            <p><strong>Negative Prompt:</strong></p>
+            <code>ugly, blurry, low quality, distorted</code>
+            <p><strong>Settings:</strong> 512x512, 25 steps, guidance 7.5</p>
+            <p><strong>Result:</strong> Stunning image in ~20 seconds! ⚡</p>
+        </div>
+
+        <div class="footer">
+            <p><strong>Need Help?</strong></p>
+            <p>Run: <code>python test_installation.py</code> to verify your setup</p>
+            <p>Check <code>TROUBLESHOOTING.md</code> for common issues</p>
+            <br>
+            <p>Made with ❤️ for RTX 3050 users | 2024</p>
+        </div>
+    </div>
+</body>
+</html>
